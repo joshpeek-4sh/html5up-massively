@@ -10,6 +10,42 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+#main > .posts {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+#main > .posts > article {
+	width: auto;
+	display: grid;
+	grid-row: span 4;
+	grid-template-rows: subgrid;
+	row-gap: 0;
+	border-width: 0 0 2px 0;
+	border-style: solid;
+	border-color: #eeeeee;
+}
+#main > .posts > article:nth-child(2n) {
+	border-left-width: 2px;
+}
+#main > .posts > article > header {
+	align-self: start;
+}
+#main > .posts > article .image.fit img {
+	width: 100%;
+	aspect-ratio: 560 / 290;
+	object-fit: cover;
+	object-position: top;
+}
+#main > .posts > article > .actions {
+	align-self: end;
+	margin-bottom: 0;
+}
+@media screen and (max-width: 736px) {
+	#main > .posts { grid-template-columns: 1fr; }
+	#main > .posts > article:nth-child(2n) { border-left-width: 0; }
+}
+</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -69,47 +105,51 @@
 
 						<!-- Posts -->
 							<section class="posts">
-								<article>
-									<header>
-										<span class="date">October 30, 2026</span>
-										<h2><a href="https://joshpeek-4sh.github.io/GroupProjectRepository/">Project 1: Bean There Coffee<br />
-										</a></h2>
-									</header>
-									<a href="https://joshpeek-4sh.github.io/GroupProjectRepository/" class="image fit"><img src="images/beantherecoffee.jpg" alt="" /></a>
-									<p style="text-align: left;"> This project, created in my Intro to Data Science course, analyzed Bean There Coffee sales across 3 stores from March 1, 2025 to August 30, 2025.</p>
-									<ul class="actions special">
-										<li><a href="https://joshpeek-4sh.github.io/GroupProjectRepository/" class="button">Grab a Cup</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">December 3, 2026</span>
-										<h2><a href="https://joshpeek-4sh.github.io/District_of_Citations/">Project 2: District of Citations<br />
-										</a></h2>
-									</header>
-									<a href="https://joshpeek-4sh.github.io/District_of_Citations/" class="image fit"><img src="images/map-preview (1).jpg" alt="images/map-preview(1).jpg" /></a>
-									<p style="text-align: left;">This project, created in my Intro to Data Science course, analyzes publicly available data from catalog.data.gov that logs parking citations in the District of Columbia throughout September 2026. Click the map to access the dashboard</p>
-									<ul class="actions special">
-										<li><a href="https://joshpeek-4sh.github.io/Report/" class="button">View the Report</a></li>
-									</ul>
-								</article>
-								<article>
-  <a href="https://joshpeek-4sh.github.io/archiveofdigihumanities/" class="image fit" target="_blank">
-    <img src="images/digital-humanities.jpg" alt="The Archive of Digital Humanities project preview" />
-  </a>
-  <p style="text-align: left;"> This project, created in my Honors Humanities Seminar course, explores how Toni Morrison's career as an editor and as a writer overlapped and how Langston Hughes' works persist across different anthology editions.</p>
-  <ul class="actions special">
-    <li><a href="https://joshpeek-4sh.github.io/archiveofdigihumanities/" class="button" target="_blank">Enter the Archive</a></li>
-  </ul>
-</article>
-								<article>
-								
-								</article>
-						
-								<article>
-								
-								</article>
-							</section>
+							<article>
+								<header>
+									<span class="date">November 17, 2026</span>
+									<h2><a href="https://joshpeek-4sh.github.io/HughesAnthologies/">Project 1: Langston Hughes Across Anthologies</a></h2>
+								</header>
+								<a href="https://joshpeek-4sh.github.io/HughesAnthologies/" class="image fit"><img src="images/Hughes.png" alt="Langston Hughes Across Anthologies preview" /></a>
+								<p style="text-align: left;">This project, created in my Honors Humanities Seminar course, examines how Langston Hughes's literary works appear across different anthology editions. Click the building to access the interactive scrollytelling visualization.</p>
+								<ul class="actions special">
+									<li><a href="https://joshpeek-4sh.github.io/HughesAnthologies/" class="button">Take a Tour of the Building</a></li>
+								</ul>
+							</article>
+							<article>
+								<header>
+									<span class="date">November 17, 2026</span>
+									<h2><a href="https://joshpeek-4sh.github.io/TheEditorandtheNovelist/">Project 2: The Editor and the Novelist</a></h2>
+								</header>
+								<a href="https://joshpeek-4sh.github.io/TheEditorandtheNovelist/" class="image fit"><img src="images/Morrison.png" alt="The Editor and the Novelist preview" /></a>
+								<p style="text-align: left;">This project, created in my Honors Humanities Seminar course, explores how Toni Morrison's career as a writer and editor at Random House overlapped. Click the tree to access the interactive scrollytelling visualization.</p>
+								<ul class="actions special">
+									<li><a href="https://joshpeek-4sh.github.io/TheEditorandtheNovelist/" class="button">Climb the Tree</a></li>
+								</ul>
+							</article>
+							<article>
+								<header>
+									<span class="date">December 3, 2026</span>
+									<h2><a href="https://joshpeek-4sh.github.io/District_of_Citations/">Project 3: District of Citations</a></h2>
+								</header>
+								<a href="https://joshpeek-4sh.github.io/District_of_Citations/" class="image fit"><img src="images/map-preview (1).jpg" alt="District of Citations map preview" /></a>
+								<p style="text-align: left;">This project, created in my Intro to Data Science course, analyzes publicly available data from catalog.data.gov that logs parking citations in the District of Columbia throughout September 2026. Click the map to access the dashboard.</p>
+								<ul class="actions special">
+									<li><a href="https://joshpeek-4sh.github.io/Report/" class="button">View the Report</a></li>
+								</ul>
+							</article>
+							<article>
+								<header>
+									<span class="date">December 4, 2026</span>
+									<h2><a href="https://joshpeek-4sh.github.io/archiveofdigihumanities/">Project 4: The Archive of Digital Humanities</a></h2>
+								</header>
+								<a href="https://joshpeek-4sh.github.io/archiveofdigihumanities/" class="image fit" target="_blank"><img src="images/digital-humanities.jpg" alt="The Archive of Digital Humanities preview" /></a>
+								<p style="text-align: left;">This project, created in my Honors Humanities Seminar course, combines my first two projects in a reimagined format, in one self contained HTML file. Click the museum to access the interactive visualization.</p>
+								<ul class="actions special">
+									<li><a href="https://joshpeek-4sh.github.io/archiveofdigihumanities/" class="button" target="_blank">Enter the Archive</a></li>
+								</ul>
+							</article>
+						</section>
 
 
 					</div>
@@ -117,42 +157,30 @@
 				<!-- Footer -->
 					<footer id="footer">
 						<section>
-							<form method="post" action="#">
+							<form method="post" action="https://formspree.io/f/mbgyoybe">
 								<div class="fields">
 									<div class="field">
 										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
+										<input type="text" name="name" id="name" required />
 									</div>
 									<div class="field">
 										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
+										<input type="email" name="email" id="email" required />
 									</div>
 									<div class="field">
 										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
+										<textarea name="message" id="message" rows="3" required></textarea>
 									</div>
 								</div>
+								<input type="hidden" name="_subject" value="New message from my portfolio" />
 								<ul class="actions">
 									<li><input type="submit" value="Send Message" /></li>
 								</ul>
 							</form>
 						</section>
-						<section class="split contact">
-							<section class="alt">
-								<h3></h3>
-								<p><br />
-								</p>
-							</section>
+						
 							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="#">info@untitled.tld</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
+								<h3>Socials</h3>
 								<ul class="icons alt">
 							
 									<li><a href="https://www.linkedin.com/in/joshua-peek-720a38391/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
