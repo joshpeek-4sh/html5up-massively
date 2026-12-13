@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Resume | Joshua Peek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Source+Sans+Pro:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+	:root {
+		--ink: #212931;
+		--soft: #555a60;
+		--line: #eeeeee;
+		--accent: #18bfef;
+	}
+	* { box-sizing: border-box; }
+	body {
+		margin: 0;
+		background: #1e252d url("images/bg.jpg") center / cover fixed;
+		color: var(--ink);
+		font: 300 16px/1.75 "Merriweather", Georgia, serif;
+	}
+	.topbar {
+		max-width: 900px;
+		margin: 0 auto;
+		padding: 28px 24px 18px;
+	}
+	.back {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		padding: 0 22px;
+		height: 46px;
+		border: 2px solid #ffffff;
+		color: #ffffff;
+		background: rgba(0, 0, 0, .25);
+		font: 900 13px/1 "Source Sans Pro", Helvetica, sans-serif;
+		letter-spacing: .075em;
+		text-transform: uppercase;
+		text-decoration: none;
+		transition: background .2s, color .2s;
+	}
+	.back:hover { background: #ffffff; color: var(--ink); }
+	.back svg { width: 16px; height: 16px; }
+
+	main {
+		max-width: 900px;
+		margin: 0 auto 60px;
+		background: #ffffff;
+		padding: 64px 72px;
+	}
+	header.intro {
+		display: flex;
+		align-items: center;
+		gap: 36px;
+		padding-bottom: 32px;
+		border-bottom: 2px solid var(--line);
+	}
+	header.intro img {
+		width: 150px;
+		height: 150px;
+		object-fit: cover;
+		object-position: top;
+		border-radius: 50%;
+		flex: none;
+	}
+	h1 {
+		margin: 0 0 8px;
+		font: 900 2.6rem/1.1 "Source Sans Pro", Helvetica, sans-serif;
+		letter-spacing: .075em;
+		text-transform: uppercase;
+	}
+	.contact { margin: 0; color: var(--soft); font-size: .95rem; }
+	.contact a { color: inherit; border-bottom: 1px dotted; text-decoration: none; }
+
+	section { padding: 32px 0; border-bottom: 2px solid var(--line); }
+	section:last-child { border-bottom: 0; padding-bottom: 0; }
+	h2 {
+		margin: 0 0 18px;
+		font: 900 1.05rem/1.3 "Source Sans Pro", Helvetica, sans-serif;
+		letter-spacing: .15em;
+		text-transform: uppercase;
+	}
+	.entry { margin-bottom: 22px; }
+	.entry:last-child { margin-bottom: 0; }
+	.entry-head {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 16px;
+		flex-wrap: wrap;
+	}
+	h3 {
+		margin: 0;
+		font: 700 1.1rem/1.4 "Source Sans Pro", Helvetica, sans-serif;
+	}
+	h3 span { font-weight: 400; color: var(--soft); }
+	.date {
+		font: 400 .8rem/1.4 "Source Sans Pro", Helvetica, sans-serif;
+		letter-spacing: .1em;
+		text-transform: uppercase;
+		color: var(--soft);
+		white-space: nowrap;
+	}
+	.sub { margin: 2px 0 0; font-style: italic; }
+	ul { margin: 8px 0 0; padding-left: 1.2em; }
+	li { margin-bottom: 4px; }
+	p { margin: 0; }
+	.skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+	.skills li {
+		margin: 0;
+		padding: 6px 14px;
+		border: 2px solid var(--line);
+		font: 700 .8rem/1.4 "Source Sans Pro", Helvetica, sans-serif;
+		letter-spacing: .08em;
+		text-transform: uppercase;
+	}
+
+	@media (max-width: 736px) {
+		main { padding: 36px 24px; }
+		header.intro { flex-direction: column; text-align: center; gap: 20px; }
+		h1 { font-size: 2rem; }
+		.topbar { padding: 18px 16px 12px; }
+	}
+	@media print {
+		body { background: none; }
+		.topbar { display: none; }
+		main { margin: 0; padding: 0; max-width: none; }
+	}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+	<a class="back" href="https://joshpeek-4sh.github.io/html5up-massively/">
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+		Back to Portfolio
+	</a>
+</div>
+
+<main>
+	<header class="intro">
+		<img src="images/New_Headshot_JP.jpg" alt="Joshua Peek" />
+		<div>
+			<h1>Joshua Michael Peek</h1>
+			<p class="contact">Atlanta, GA &middot; (470) 390-1307 &middot; <a href="mailto:jpeek6535@gmail.com">jpeek6535@gmail.com</a></p>
+		</div>
+	</header>
+
+	<section>
+		<h2>Profile</h2>
+		<p>High-achieving and community-driven student, with a proven record of leadership, academic excellence, and service. Aspiring Social Policy Analyst. Demonstrates the ability to lead diverse teams, organize impactful initiatives, and mentor peers. Passionate about using leadership, education, and service to create meaningful change in both school and community environments. Research interests lie in the intersection of Black Governance and Community Development, as well as Fine Arts and Cultural Meaning Making.</p>
+	</section>
+
+	<section>
+		<h2>Education</h2>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Howard University <span>&middot; Washington, DC</span></h3>
+				<span class="date">Expected May 2030</span>
+			</div>
+			<p class="sub">Political Science and History Double Major; Sociology and Community Development Minor</p>
+			<ul>
+				<li>Member of the 4th Cohort of the Humanities and Social Sciences Scholars Program</li>
+				<li>Member of the Marching and Concert Band</li>
+				<li>3.88 Cumulative GPA</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Dutchtown High School <span>&middot; Hampton, GA</span></h3>
+				<span class="date">May 2026</span>
+			</div>
+			<p class="sub">High School Diploma</p>
+			<ul>
+				<li>Class Rank: 19/419 (Top 5%)</li>
+				<li>GPA: 4.375 (Weighted) | 3.958 (Unweighted)</li>
+				<li>Rigorous Coursework: Advanced Placement &amp; Honors; CTAE Business and Fine Arts Pathways</li>
+			</ul>
+		</div>
+	</section>
+
+	<section>
+		<h2>Leadership Experience</h2>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Mr. Dutchtown High School</h3>
+				<span class="date">2025 &ndash; 2026</span>
+			</div>
+			<ul>
+				<li>Selected as the official student representative and face of the school.</li>
+				<li>Led and organized school-wide and community initiatives promoting student engagement and leadership.</li>
+				<li><strong>Planner/Organizer, Male Mentorship Expo:</strong> Connected students with community leaders to develop professional and interpersonal skills.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Student Government Association <span>&middot; Senior Class Representative</span></h3>
+				<span class="date">Sept 2025 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Represented the senior class by communicating student needs and perspectives to the SGA council.</li>
+				<li>Collaborated with leadership to plan and execute major senior events and activities.</li>
+				<li>Supported the SGA President in executing initiatives and ensuring successful class engagement.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Sound of Dutchtown Band <span>&middot; Brass Captain</span></h3>
+				<span class="date">May 2025 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Led and mentored the brass section, ensuring performance standards were met and exceeded.</li>
+				<li>Took initiative to lead the full ensemble when necessary.</li>
+				<li>Fostered teamwork, discipline, and musical growth within the band.</li>
+				<li>Supported overall band preparedness and performance excellence.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Dutchtown High School Ambassador</h3>
+				<span class="date">July 2024 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Represented the school at various in-school and external events.</li>
+				<li>Provided tours for new students and assisted with their transition.</li>
+				<li>Greeted and guided visitors during school events.</li>
+				<li>Supported Grade Level Parent Nights and other school programs.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>School Safety Advisory Council Member <span>&middot; Dutchtown High School</span></h3>
+				<span class="date">Sept 2023 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Met to discuss the current state of school safety and plan initiatives to increase the overall safety and well-being of students, faculty, and staff.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>Helen Ruffin Reading Bowl <span>&middot; Team Leader</span></h3>
+				<span class="date">Sept 2025 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Led team to <strong>1st Place County Championship (2026)</strong>.</li>
+				<li>Organized preparation strategy and guided team performance under competition conditions.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>College Board BigFuture Ambassador</h3>
+				<span class="date">Feb 2026 &ndash; July 2026</span>
+			</div>
+			<ul>
+				<li>Provided peer guidance on college and career planning.</li>
+				<li>Promoted BigFuture resources and guided students through scholarship and financial aid navigation.</li>
+			</ul>
+		</div>
+	</section>
+
+	<section>
+		<h2>Honors &amp; Awards</h2>
+		<ul>
+			<li>Member of the 4th Cohort of the Howard University Humanities and Social Sciences Scholars Program</li>
+			<li>Recipient of the Carmen M. Dekmar Scholarship</li>
+			<li>Mr. Dutchtown High School (2025&ndash;2026)</li>
+			<li>College Board African American Recognition Award for Outstanding Academic Achievement</li>
+			<li>College Board National Recognition Program for Outstanding Academic Achievement</li>
+			<li>College Board AP Scholar Award (Scores: 4&ndash;5 across multiple AP exams)</li>
+			<li>Participant in the 79th Commemoration of D-Day Ceremony and Parade in Normandy, France</li>
+			<li>Participant in the 83rd Commemoration of Pearl Harbor Ceremony and Parade in Pearl Harbor and Waikiki, Hawaii</li>
+			<li>All-A Honor Roll</li>
+			<li>Governor&rsquo;s Honors Program &ndash; District Finalist</li>
+			<li>ACT High Score Award</li>
+			<li>Mr. Junior 2024&ndash;2025</li>
+			<li>Red Cross Sickle Cell Fighter Award</li>
+			<li>Georgia Mass Band Member</li>
+			<li>GMEA District 6 Honor Band (2nd Chair, 2026)</li>
+			<li>Henry County Helen Ruffin Reading Bowl &ndash; County Champion (2026)</li>
+		</ul>
+	</section>
+
+	<section>
+		<h2>Affiliations</h2>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>National Beta Club <span>&middot; Dutchtown High School Chapter</span></h3>
+				<span class="date">Sept 2023 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Participated in community service projects that support the Dutchtown community, including food drives, campus clean-ups, and reading programs for elementary school students.</li>
+				<li>Assisted with event setup and clean-up, and provided support to teachers and school initiatives.</li>
+			</ul>
+		</div>
+		<div class="entry">
+			<div class="entry-head">
+				<h3>National Honor Society <span>&middot; Dutchtown High School Chapter</span></h3>
+				<span class="date">Sept 2024 &ndash; May 2026</span>
+			</div>
+			<ul>
+				<li>Served the school and community by tutoring students, assisting teachers, and collaborating with other local organizations.</li>
+				<li>Supported school events by assisting with setup, clean-up, and organization.</li>
+			</ul>
+		</div>
+	</section>
+
+	<section>
+		<h2>Core Skills</h2>
+		<ul class="skills">
+			<li>Leadership</li><li>Public Speaking</li><li>Team Building</li><li>Communication</li>
+			<li>Time Management</li><li>Initiative</li><li>Conflict Resolution</li><li>Adaptability</li><li>Enthusiasm</li>
+		</ul>
+	</section>
+</main>
+
+</body>
+</html>
